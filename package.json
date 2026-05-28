@@ -22,7 +22,7 @@
     "gulp-watch": "^4.3.5",
     "jake": "latest",
     "path": "^0.12.7",
-    "tmp": "0.0.23",
+    "tmp": "0.2.6",
     "wrench": "^1.5.8"
   },
   "engines": {
